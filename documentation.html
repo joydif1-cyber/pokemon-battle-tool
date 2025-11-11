@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokémon Battle Comparison Tool - Documentation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1, h2 {
+      color: #FFCC00;
+    }
+    code {
+      background: #eee;
+      padding: 2px 4px;
+      border-radius: 3px;
+      font-family: monospace;
+    }
+    ul {
+      margin-left: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pokémon Battle Comparison Tool</h1>
+  <p>This tool allows you to compare two Pokémon based on their stats and type effectiveness to see who would likely win in a battle.</p>
+
+  <h2>How to Use</h2>
+  <ol>
+    <li>Use the filters at the top to narrow down Pokémon by <strong>Type</strong>, <strong>Generation</strong>, or <strong>Legendary</strong> status.</li>
+    <li>Select two Pokémon from the dropdown menus labeled <em>Pokémon 1</em> and <em>Pokémon 2</em>.</li>
+    <li>The tool will display detailed stats and types for each selected Pokémon.</li>
+    <li>The battle result section will show which Pokémon is predicted to win based on attack power and type effectiveness.</li>
+    <li>A stats comparison chart visually compares the stats of the two Pokémon.</li>
+  </ol>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Filter Pokémon by type, generation, and legendary status.</li>
+    <li>Compare stats such as HP, Attack, Defense, Special Attack, Special Defense, and Speed.</li>
+    <li>Calculate type effectiveness multipliers for battle prediction.</li>
+    <li>Visual bar chart comparison of stats using D3.js.</li>
+  </ul>
+
+  <h2>Technical Details</h2>
+  <ul>
+    <li>Data is loaded from a local <code>pokemon_data.js</code> file containing Pokémon stats and info.</li>
+    <li>Uses D3.js v3 for rendering the stats comparison chart.</li>
+    <li>Responsive and user-friendly interface with filters and dropdowns.</li>
+  </ul>
+
+  <h2>Notes</h2>
+  <ul>
+    <li>Ensure <code>pokemon_data.js</code> is in the same directory as <code>index.html</code>.</li>
+    <li>Open <code>index.html</code> in a modern browser to use the tool.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For questions or feedback, please contact the developer.</p>
+</body>
+</html>
